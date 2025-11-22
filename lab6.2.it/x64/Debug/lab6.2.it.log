@@ -1,0 +1,3 @@
+﻿  lab6.2.it.cpp
+C:\Users\DELL\source\repos\lab6.2.it\lab6.2.it\lab6.2.it.cpp(44,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  lab6.2.it.vcxproj -> C:\Users\DELL\source\repos\lab6.2.it\x64\Debug\lab6.2.it.exe
